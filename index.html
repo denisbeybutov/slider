@@ -9,15 +9,27 @@
 <body>
     <div class="container">
         <div class="carousel">
-            <button class="carousel__button-prev">-</button>
+            <button class="carousel__button-prev" id="prev"></button>
             <div class="carousel__screen">
-                <img src="" alt="" class="carousel__img_extreme">
-                <img src="" alt="" class="carousel__img_medium">
-                <img src="" alt="" class="carousel__img_extreme">
+                <img src="./images/01.jpg" alt="" class="carousel__img hidden" data-carousel-id="1">
+                <img src="./images/01.jpg" alt="" class="carousel__img extreme" data-carousel-id="2">
+                <img src="./images/02.jpg" alt="" class="carousel__img medium" data-carousel-id="3">
+                <img src="./images/03.jpg" alt="" class="carousel__img extreme" data-carousel-id="4">
+                <img src="./images/04.jpg" alt="" class="carousel__img hidden" data-carousel-id="5">
+                <img src="./images/05.jpg" alt="" class="carousel__img hidden" data-carousel-id="6">
+                <img src="./images/06.jpg" alt="" class="carousel__img hidden" data-carousel-id="7">
+                <img src="./images/06.jpg" alt="" class="carousel__img hidden" data-carousel-id="8">
             </div>
-            <button class="carousel__button-next">+</button>
+            <button class="carousel__button-next" id="next"></button>
         </div>
-        <div class="marker">----</div>
+        <div class="marker">
+            <img class="marker__dot" src="./icons/dot-white.svg" alt="" data-mark-id="1">
+            <img class="marker__dot" src="./icons/dot-blue.svg" alt="" data-mark-id="2">
+            <img class="marker__dot" src="./icons/dot-white.svg" alt="" data-mark-id=3>
+            <img class="marker__dot" src="./icons/dot-white.svg" alt="" data-mark-id="4">
+            <img class="marker__dot" src="./icons/dot-white.svg" alt="" data-mark-id="5">
+            <img class="marker__dot" src="./icons/dot-white.svg" alt="" data-mark-id="6">
+        </div>
     </div>
     <script src="./script.js"></script>
 </body>
