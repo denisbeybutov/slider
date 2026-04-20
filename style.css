@@ -1,0 +1,95 @@
+* { 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.carousel{
+    width: 700px;
+    height: 368px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.carousel__button-prev {
+    background: url('./icons/arrow-left-white.svg');
+    width: 30px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    transition: scale .3s;
+}
+
+
+
+
+.carousel__button-prev:hover {
+    background: url('./icons/arrow-left-blue.svg');
+    background-repeat: no-repeat;
+}
+
+.carousel__button-prev:active {
+    scale: 1.1;
+}
+
+
+
+.carousel__button-next {
+    background: url('./icons/arrow-right-white.svg');
+    width: 30px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    transition: scale .3s;
+}
+
+.carousel__button-next:hover {
+    background: url('./icons/arrow-right-blue.svg');
+    background-repeat: no-repeat;
+}
+
+.carousel__button-next:active {
+    scale: 1.1;
+}
+
+.carousel__screen {
+    width: 520px;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.carousel__img.medium{
+    width: 192px;
+    height: 256px;
+}
+
+.carousel__img.extreme{
+    width: 144px;
+    height: 192px;
+    transform: translateY(30px);
+}
+
+.marker {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    width: 700px;
+}
+
+.marker__dot {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.transparent {
+    opacity: 0;
+}
